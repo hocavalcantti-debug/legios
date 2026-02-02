@@ -1,0 +1,2317 @@
+
+
+
+    
+    
+    
+    Instituto Cultural LEGIOS: Integração, Cultura e Esporte para Transformar Vidas
+    
+    
+    <!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.legios.ong/">
+<meta property="og:title" content="Instituto Cultural LEGIOS: Integração, Cultura e Esporte">
+<meta property="og:description" content="Promovemos o desenvolvimento pessoal e social através de atividades comunitárias, esportivas e culturais em Salvador/BA.">
+<meta property="og:image" content="https://via.placeholder.com/1200x630/1a3a5f/ffffff?text=LEGIOS+Transforma">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://www.legios.ong/">
+<meta property="twitter:title" content="Instituto Cultural LEGIOS: Integração, Cultura e Esporte">
+<meta property="twitter:description" content="Promovemos o desenvolvimento pessoal e social através de atividades comunitárias, esportivas e culturais.">
+<meta property="twitter:image" content="https://via.placeholder.com/1200x675/1a3a5f/ffffff?text=LEGIOS+Transforma">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%231a3a5f%22>🎯</text></svg>">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%231a3a5f%22>🎯</text></svg>">
+
+<!-- Google Fonts - Otimizado -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Critical CSS Inline (Otimizado) -->
+<style>
+    /* ============================================
+       VARIÁVEIS CSS GLOBAIS
+       ============================================ */
+    :root {
+        /* Paleta Principal */
+        --color-primary: #1a3a5f; /* Azul Petróleo/Escuro */
+        --color-primary-dark: #0f2940;
+        --color-primary-light: #2a4a7f;
+        --color-secondary: #ff6b6b; /* Coral/Salmão */
+        --color-secondary-dark: #ff5252;
+        --color-secondary-light: #ff8585;
+
+        /* Cores Neutras */
+        --color-text-dark: #333333;
+        --color-text-medium: #666666;
+        --color-text-light: #f4f4f4;
+        --color-background-light: #ffffff;
+        --color-background-dark: #1a3a5f;
+        --color-accent-light: #f8f9fa;
+        --color-accent-medium: #e9ecef;
+        --color-border: #dee2e6;
+
+        /* Tipografia */
+        --font-heading: 'Montserrat', sans-serif;
+        --font-body: 'Open Sans', sans-serif;
+
+        /* Espaçamento */
+        --spacing-xs: 0.25rem;   /* 4px */
+        --spacing-sm: 0.5rem;    /* 8px */
+        --spacing-md: 1rem;      /* 16px */
+        --spacing-lg: 1.5rem;    /* 24px */
+        --spacing-xl: 2rem;      /* 32px */
+        --spacing-xxl: 3rem;     /* 48px */
+        --spacing-xxxl: 4rem;    /* 64px */
+
+        /* Alturas */
+        --header-height: 4.5rem; /* 72px */
+
+        /* Bordas */
+        --border-radius-sm: 0.25rem;  /* 4px */
+        --border-radius: 0.5rem;      /* 8px */
+        --border-radius-lg: 1rem;     /* 16px */
+        --border-radius-xl: 1.5rem;   /* 24px */
+
+        /* Sombras */
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+        --shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        --shadow-md: 0 4px 15px rgba(0, 0, 0, 0.2);
+        --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.25);
+        --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+        /* Transições */
+        --transition-fast: 0.2s ease;
+        --transition: 0.3s ease;
+        --transition-slow: 0.5s ease;
+
+        /* Z-index */
+        --z-dropdown: 100;
+        --z-sticky: 200;
+        --z-fixed: 300;
+        --z-modal-backdrop: 400;
+        --z-modal: 500;
+        --z-popover: 600;
+        --z-tooltip: 700;
+    }
+
+    /* ============================================
+       RESET E BASE
+       ============================================ */
+    *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        font-size: 16px;
+        -webkit-text-size-adjust: 100%; /* Garante que o tamanho da fonte não seja ajustado automaticamente em iOS */
+    }
+
+    body {
+        font-family: var(--font-body);
+        line-height: 1.6;
+        color: var(--color-text-dark);
+        background-color: var(--color-background-light);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden; /* Previne rolagem horizontal indesejada */
+    }
+
+    /* Estilos para acessibilidade de foco */
+    .user-is-tabbing *:focus {
+        outline: 3px solid var(--color-secondary-dark);
+        outline-offset: 2px;
+        border-radius: var(--border-radius-sm);
+    }
+    .user-is-tabbing a:focus,
+    .user-is-tabbing button:focus,
+    .user-is-tabbing input:focus,
+    .user-is-tabbing select:focus,
+    .user-is-tabbing textarea:focus {
+        outline: 3px solid var(--color-secondary-dark);
+        outline-offset: 2px;
+        border-radius: var(--border-radius-sm);
+    }
+    /* Remove outline padrão para cliques do mouse */
+    body:not(.user-is-tabbing) *:focus {
+        outline: none;
+    }
+
+    /* Estilos para usuários com preferência de movimento reduzido */
+    .reduced-motion * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    /* Links */
+    a {
+        color: var(--color-primary);
+        text-decoration: none;
+        transition: color var(--transition-fast);
+    }
+
+    a:hover,
+    a:focus {
+        color: var(--color-secondary);
+        text-decoration: underline;
+    }
+
+    /* Headings */
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: var(--spacing-md);
+        color: var(--color-primary-dark);
+    }
+
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.5rem; }
+    h3 { font-size: 2rem; }
+    h4 { font-size: 1.5rem; }
+    h5 { font-size: 1.25rem; }
+    h6 { font-size: 1rem; }
+
+    /* Parágrafos */
+    p {
+        margin-bottom: var(--spacing-md);
+    }
+
+    /* Listas */
+    ul, ol {
+        margin-left: var(--spacing-xl);
+        margin-bottom: var(--spacing-md);
+    }
+
+    li {
+        margin-bottom: var(--spacing-sm);
+    }
+
+    /* Imagens */
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Container de conteúdo */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 var(--spacing-md);
+    }
+
+    /* Seções */
+    section {
+        padding: var(--spacing-xxl) 0;
+        position: relative;
+        overflow: hidden; /* Para conter elementos flutuantes ou animações */
+    }
+
+    section:nth-of-type(even) {
+        background-color: var(--color-accent-light);
+    }
+
+    /* Títulos de Seção */
+    .section-title {
+        text-align: center;
+        margin-bottom: var(--spacing-xxl);
+        position: relative;
+        padding-bottom: var(--spacing-md);
+    }
+
+    .section-title h2 {
+        font-size: 2.8rem;
+        color: var(--color-primary-dark);
+        position: relative;
+        display: inline-block;
+        margin-bottom: 0;
+    }
+
+    .section-title h2::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 4px;
+        background-color: var(--color-secondary);
+        margin: var(--spacing-sm) auto 0;
+        border-radius: 2px;
+    }
+
+    /* Botões CTA */
+    .cta-button {
+        display: inline-block;
+        padding: var(--spacing-md) var(--spacing-xl);
+        border-radius: var(--border-radius);
+        font-family: var(--font-heading);
+        font-weight: 600;
+        text-align: center;
+        transition: all var(--transition);
+        cursor: pointer;
+        text-decoration: none;
+        border: none;
+        font-size: 1rem;
+    }
+
+    .cta-button.primary-cta {
+        background-color: var(--color-secondary);
+        color: var(--color-text-light);
+        box-shadow: var(--shadow-md);
+    }
+
+    .cta-button.primary-cta:hover,
+    .cta-button.primary-cta:focus {
+        background-color: var(--color-secondary-dark);
+        box-shadow: var(--shadow-lg);
+        transform: translateY(-2px);
+        text-decoration: none;
+    }
+
+    .cta-button.secondary-cta {
+        background-color: transparent;
+        color: var(--color-primary);
+        border: 2px solid var(--color-primary);
+        box-shadow: var(--shadow-sm);
+    }
+
+    .cta-button.secondary-cta:hover,
+    .cta-button.secondary-cta:focus {
+        background-color: var(--color-primary);
+        color: var(--color-text-light);
+        box-shadow: var(--shadow-md);
+        transform: translateY(-2px);
+        text-decoration: none;
+    }
+
+    .cta-button.whatsapp-cta {
+        background-color: #25D366; /* Cor do WhatsApp */
+        color: var(--color-text-light);
+        box-shadow: var(--shadow-md);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--spacing-sm);
+    }
+
+    .cta-button.whatsapp-cta:hover,
+    .cta-button.whatsapp-cta:focus {
+        background-color: #1DA851;
+        box-shadow: var(--shadow-lg);
+        transform: translateY(-2px);
+        text-decoration: none;
+    }
+
+    .cta-button.whatsapp-cta::before {
+        content: ' ';
+        display: inline-block;
+        width: 1.2em;
+        height: 1.2em;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="%23ffffff" d="M380.9 97.1C339.4 55.6 283.8 32 224 32S108.6 55.6 67.1 97.1 32 183.8 32 243.8c0 45.9 15.1 85.6 41.4 115.4L32 480l117.7-30.9c29.9 16.3 64 25.7 94.3 25.7 59.8 0 115.4-23.6 156.9-65.1 41.5-41.5 65.1-97.1 65.1-156.9s-23.6-115.4-65.1-156.9zM224 416c-26.9 0-52.9-7.1-75.5-20.2l-5.7-3.4-56.9 14.9 15-54.9-3.1-5.9c-13.4-25.4-20.7-54.7-20.7-85.6 0-43.6 17.2-84.9 47.6-115.3s71.7-47.6 115.3-47.6 84.9 17.2 115.3 47.6 47.6 71.7 47.6 115.3c0 43.6-17.2 84.9-47.6 115.3s-71.7 47.6-115.3 47.6zM342.9 271.6c-1.7-2.9-6.8-5.7-9.7-7.1-2.9-1.4-17.2-8.5-19.9-9.7-2.7-1.2-4.7-1.4-6.8 1.4-2.1 2.9-8.2 9.7-10.1 11.7-1.9 2.1-3.8 2.3-6.8 .8-2.9-1.4-12.3-4.5-23.4-14.4-8.6-7.7-14.4-17.2-16.2-20.2-1.9-2.9-.2-4.5 1.2-5.7 1.2-1.2 2.9-2.1 4.3-3.6 1.4-1.4 1.9-2.7 2.9-4.5 1-1.9 .5-3.6-.2-5.7-1.2-2.1-6.8-16.2-9.3-22.9-2.4-6.8-4.9-5.7-6.8-5.7-1.9 0-4.1-.2-6.2-.2-2.1 0-5.7 .8-8.7 3.6-2.9 2.9-11.1 10.8-11.1 26.3 0 15.5 11.4 30.4 13 32.5 1.7 2.1 22.9 35 55.6 48.9 32.7 13.9 32.7 9.2 38.6 8.7 5.9-.5 18.6-7.6 21.2-15.1 2.7-7.6 2.7-14.1 1.9-15.1z"/></svg>');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+    /* ============================================
+       HEADER E NAVEGAÇÃO
+       ============================================ */
+    .main-header {
+        background-color: var(--color-primary);
+        color: var(--color-text-light);
+        padding: var(--spacing-md) 0;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: var(--z-sticky);
+        box-shadow: var(--shadow-sm);
+        transition: background-color var(--transition), padding var(--transition), box-shadow var(--transition);
+        display: flex;
+        align-items: center;
+        height: var(--header-height);
+    }
+
+    .main-header.scrolled {
+        background-color: var(--color-primary-dark);
+        padding: var(--spacing-sm) 0;
+        box-shadow: var(--shadow-md);
+    }
+
+    .main-header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+    }
+
+    .logo {
+        font-family: var(--font-heading);
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--color-text-light);
+        text-decoration: none;
+        transition: color var(--transition-fast);
+    }
+
+    .logo:hover,
+    .logo:focus {
+        color: var(--color-secondary);
+        text-decoration: none;
+    }
+
+    .logo span {
+        color: var(--color-secondary);
+    }
+
+    .main-menu ul {
+        list-style: none;
+        display: flex;
+        gap: var(--spacing-xl);
+    }
+
+    .main-menu a {
+        color: var(--color-text-light);
+        font-weight: 600;
+        padding: var(--spacing-sm) 0;
+        position: relative;
+        transition: color var(--transition-fast);
+    }
+
+    .main-menu a::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 3px;
+        background-color: var(--color-secondary);
+        transition: width var(--transition-fast);
+        border-radius: 2px;
+    }
+
+    .main-menu a:hover::after,
+    .main-menu a:focus::after,
+    .main-menu a.active::after {
+        width: 100%;
+    }
+
+    .main-menu a:hover,
+    .main-menu a:focus,
+    .main-menu a.active {
+        color: var(--color-secondary);
+        text-decoration: none;
+    }
+
+    /* Hamburger Menu (Mobile) */
+    .hamburger {
+        display: none; /* Escondido por padrão em desktop */
+        width: 30px;
+        height: 24px;
+        position: relative;
+        cursor: pointer;
+        z-index: var(--z-fixed);
+        background: none;
+        border: none;
+        padding: 0;
+        outline-offset: 5px; /* Para melhor visibilidade do foco */
+    }
+
+    .hamburger span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background-color: var(--color-text-light);
+        border-radius: 2px;
+        position: absolute;
+        left: 0;
+        transition: all var(--transition);
+    }
+
+    .hamburger span:nth-child(1) { top: 0; }
+    .hamburger span:nth-child(2) { top: 50%; transform: translateY(-50%); }
+    .hamburger span:nth-child(3) { bottom: 0; }
+
+    .hamburger.active span:nth-child(1) {
+        top: 50%;
+        transform: translateY(-50%) rotate(45deg);
+    }
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+        bottom: 50%;
+        transform: translateY(50%) rotate(-45deg);
+    }
+
+    /* ============================================
+       HERO SECTION
+       ============================================ */
+    .hero-section {
+        position: relative;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: var(--color-text-light);
+        overflow: hidden;
+        padding-top: var(--header-height); /* Para evitar que o conteúdo fique atrás do header */
+    }
+
+    .hero-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('https://picsum.photos/id/1015/1920/1080') no-repeat center center/cover; /* Imagem de fundo */
+        filter: brightness(0.6); /* Escurece a imagem para melhor contraste do texto */
+        z-index: 1;
+        transform: scale(1.05); /* Pequeno zoom para efeito parallax inicial */
+    }
+
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(26, 58, 95, 0.7) 0%, rgba(255, 107, 107, 0.6) 100%);
+        z-index: 2;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 3;
+        max-width: 800px;
+        padding: var(--spacing-xl);
+        animation: fadeInScale 1s ease-out forwards;
+    }
+
+    .hero-content h1 {
+        font-size: 4.5rem;
+        margin-bottom: var(--spacing-lg);
+        color: var(--color-text-light);
+        text-shadow: var(--shadow-md);
+    }
+
+    .hero-content p {
+        font-size: 1.5rem;
+        margin-bottom: var(--spacing-xxl);
+        color: var(--color-text-light);
+        text-shadow: var(--shadow-sm);
+    }
+
+    .hero-cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-lg);
+    }
+
+    /* ============================================
+       QUEM SOMOS SECTION
+       ============================================ */
+    #quem-somos .content-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--spacing-xxl);
+        align-items: center;
+        justify-content: center;
+    }
+
+    #quem-somos .text-content {
+        flex: 1;
+        min-width: 300px;
+        max-width: 600px;
+    }
+
+    #quem-somos .image-content {
+        flex: 1;
+        min-width: 300px;
+        max-width: 500px;
+        border-radius: var(--border-radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-md);
+    }
+
+    #quem-somos .image-content img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform var(--transition-slow);
+    }
+
+    #quem-somos .image-content img:hover {
+        transform: scale(1.05);
+    }
+
+    /* ============================================
+       O QUE FAZEMOS SECTION (PILAR CARDS)
+       ============================================ */
+    #o-que-fazemos .pillar-cards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: var(--spacing-xl);
+        justify-content: center;
+    }
+
+    .pillar-card {
+        background-color: var(--color-background-light);
+        border-radius: var(--border-radius-lg);
+        box-shadow: var(--shadow);
+        padding: var(--spacing-xl);
+        text-align: center;
+        transition: transform var(--transition), box-shadow var(--transition);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        min-height: 280px; /* Altura mínima para consistência */
+    }
+
+    .pillar-card:hover,
+    .pillar-card:focus-within {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow-md);
+    }
+
+    .pillar-card .icon {
+        font-size: 3.5rem;
+        color: var(--color-secondary);
+        margin-bottom: var(--spacing-md);
+        line-height: 1; /* Garante que o ícone não adicione espaçamento extra */
+    }
+
+    .pillar-card h3 {
+        color: var(--color-primary-dark);
+        margin-bottom: var(--spacing-sm);
+        font-size: 1.8rem;
+    }
+
+    .pillar-card p {
+        font-size: 1rem;
+        color: var(--color-text-medium);
+        flex-grow: 1; /* Permite que o parágrafo ocupe o espaço restante */
+    }
+
+    /* ============================================
+       TIMELINE SECTION (EVENTOS)
+       ============================================ */
+    #eventos {
+        background-color: var(--color-background-dark);
+        color: var(--color-text-light);
+    }
+
+    #eventos .section-title h2 {
+        color: var(--color-text-light);
+    }
+
+    #eventos .section-title h2::after {
+        background-color: var(--color-secondary-light);
+    }
+
+    .timeline-container {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-xl);
+        align-items: center;
+    }
+
+    .timeline-main-image {
+        width: 100%;
+        max-width: 800px;
+        height: 450px; /* Altura fixa para a imagem principal */
+        background-color: var(--color-accent-medium);
+        border-radius: var(--border-radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .timeline-main-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+        transition: transform var(--transition-slow);
+    }
+
+    .timeline-main-image img:hover {
+        transform: scale(1.03);
+    }
+
+    .timeline-main-image .caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        color: var(--color-text-light);
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: 1.1rem;
+        text-align: left;
+    }
+
+    .timeline-thumbnails {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-md);
+        max-width: 800px;
+    }
+
+    .timeline-thumbnail {
+        width: 100px;
+        height: 70px;
+        border-radius: var(--border-radius-sm);
+        overflow: hidden;
+        cursor: pointer;
+        border: 2px solid transparent;
+        transition: border-color var(--transition), transform var(--transition);
+        box-shadow: var(--shadow-sm);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .timeline-thumbnail img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .timeline-thumbnail span {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        color: var(--color-text-light);
+        font-size: 0.7rem;
+        padding: 2px 5px;
+        text-align: center;
+        opacity: 0;
+        transition: opacity var(--transition-fast);
+    }
+
+    .timeline-thumbnail:hover,
+    .timeline-thumbnail:focus {
+        border-color: var(--color-secondary);
+        transform: translateY(-3px);
+        outline: none; /* O outline é gerenciado pelo user-is-tabbing */
+    }
+
+    .timeline-thumbnail:hover span,
+    .timeline-thumbnail:focus span {
+        opacity: 1;
+    }
+
+    /* Lightbox */
+    .image-lightbox {
+        display: none; /* Escondido por padrão */
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.9);
+        z-index: var(--z-modal);
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        transition: opacity var(--transition-fast);
+    }
+
+    .image-lightbox.active {
+        display: flex;
+        opacity: 1;
+    }
+
+    .lightbox-content {
+        position: relative;
+        max-width: 90%;
+        max-height: 90%;
+        background-color: var(--color-background-light);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-xl);
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .lightbox-content img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        display: block;
+    }
+
+    .close-lightbox {
+        position: absolute;
+        top: var(--spacing-md);
+        right: var(--spacing-md);
+        background: var(--color-secondary);
+        color: var(--color-text-light);
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: background-color var(--transition-fast), transform var(--transition-fast);
+        z-index: var(--z-tooltip);
+    }
+
+    .close-lightbox:hover,
+    .close-lightbox:focus {
+        background-color: var(--color-secondary-dark);
+        transform: scale(1.1);
+        outline: none;
+    }
+
+    /* ============================================
+       COMO PARTICIPAR SECTION
+       ============================================ */
+    #como-participar .participation-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: var(--spacing-xl);
+        justify-content: center;
+    }
+
+    .participation-card {
+        background-color: var(--color-background-light);
+        border-radius: var(--border-radius-lg);
+        box-shadow: var(--shadow);
+        padding: var(--spacing-xl);
+        text-align: center;
+        transition: transform var(--transition), box-shadow var(--transition);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between; /* Para empurrar o botão para baixo */
+        min-height: 320px; /* Altura mínima para consistência */
+    }
+
+    .participation-card:hover,
+    .participation-card:focus-within {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow-md);
+    }
+
+    .participation-card .icon {
+        font-size: 4rem;
+        color: var(--color-primary);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .participation-card h3 {
+        color: var(--color-primary-dark);
+        margin-bottom: var(--spacing-sm);
+        font-size: 2rem;
+    }
+
+    .participation-card p {
+        font-size: 1.1rem;
+        color: var(--color-text-medium);
+        margin-bottom: var(--spacing-xl);
+        flex-grow: 1; /* Permite que o parágrafo ocupe o espaço restante */
+    }
+
+    /* ============================================
+       CONTATO SECTION
+       ============================================ */
+    #contato {
+        background-color: var(--color-primary-dark);
+        color: var(--color-text-light);
+    }
+
+    #contato .section-title h2 {
+        color: var(--color-text-light);
+    }
+
+    #contato .section-title h2::after {
+        background-color: var(--color-secondary-light);
+    }
+
+    #contato .contact-content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--spacing-xxl);
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    #contato .contact-info {
+        flex: 1;
+        min-width: 300px;
+        max-width: 450px;
+        text-align: left;
+    }
+
+    #contato .contact-info h3 {
+        color: var(--color-text-light);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    #contato .contact-info p {
+        font-size: 1.1rem;
+        margin-bottom: var(--spacing-md);
+        color: var(--color-text-light);
+    }
+
+    #contato .contact-info a {
+        color: var(--color-secondary-light);
+        text-decoration: underline;
+    }
+
+    #contato .contact-info a:hover,
+    #contato .contact-info a:focus {
+        color: var(--color-secondary);
+    }
+
+    #contato .contact-form-wrapper {
+        flex: 2;
+        min-width: 300px;
+        max-width: 600px;
+        background-color: var(--color-background-light);
+        padding: var(--spacing-xxl);
+        border-radius: var(--border-radius-lg);
+        box-shadow: var(--shadow-lg);
+    }
+
+    #contato .contact-form-wrapper h3 {
+        color: var(--color-primary-dark);
+        text-align: center;
+        margin-bottom: var(--spacing-xl);
+    }
+
+    .form-group {
+        margin-bottom: var(--spacing-lg);
+        position: relative;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: var(--spacing-sm);
+        font-weight: 600;
+        color: var(--color-text-dark);
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="tel"],
+    .form-group textarea {
+        width: 100%;
+        padding: var(--spacing-md);
+        border: 1px solid var(--color-border);
+        border-radius: var(--border-radius-sm);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 3px rgba(26, 58, 95, 0.2);
+        outline: none;
+    }
+
+    .form-group textarea {
+        resize: vertical;
+        min-height: 120px;
+    }
+
+    .form-group .error-message {
+        color: var(--color-secondary-dark);
+        font-size: 0.875rem;
+        margin-top: var(--spacing-xs);
+        display: none; /* Escondido por padrão */
+    }
+
+    .form-group.error input,
+    .form-group.error textarea {
+        border-color: var(--color-secondary-dark);
+    }
+
+    .form-submit-button {
+        width: 100%;
+        padding: var(--spacing-md) var(--spacing-xl);
+        background-color: var(--color-primary);
+        color: var(--color-text-light);
+        border: none;
+        border-radius: var(--border-radius);
+        font-family: var(--font-heading);
+        font-weight: 600;
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: background-color var(--transition), transform var(--transition);
+        box-shadow: var(--shadow-md);
+    }
+
+    .form-submit-button:hover,
+    .form-submit-button:focus {
+        background-color: var(--color-primary-light);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    /* ============================================
+       FOOTER
+       ============================================ */
+    .main-footer {
+        background-color: var(--color-primary);
+        color: var(--color-text-light);
+        padding: var(--spacing-xxl) 0 var(--spacing-md) 0;
+        font-size: 0.95rem;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-xxl);
+        margin-bottom: var(--spacing-xxl);
+    }
+
+    .footer-brand .logo {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-md);
+        display: inline-block;
+    }
+
+    .footer-brand p {
+        color: var(--color-text-light);
+        font-size: 0.9rem;
+    }
+
+    .footer-links h4,
+    .footer-contact h4 {
+        font-size: 1.3rem;
+        color: var(--color-text-light);
+        margin-bottom: var(--spacing-lg);
+        position: relative;
+        padding-bottom: var(--spacing-sm);
+    }
+
+    .footer-links h4::after,
+    .footer-contact h4::after {
+        content: '';
+        display: block;
+        width: 50px;
+        height: 3px;
+        background-color: var(--color-secondary);
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        border-radius: 2px;
+    }
+
+    .footer-links ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .footer-links ul li {
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .footer-links ul li a {
+        color: var(--color-text-light);
+        transition: color var(--transition-fast);
+        display: block;
+    }
+
+    .footer-links ul li a:hover,
+    .footer-links ul li a:focus {
+        color: var(--color-secondary);
+        text-decoration: underline;
+        transform: translateX(5px);
+    }
+
+    .footer-contact p {
+        margin-bottom: var(--spacing-sm);
+        color: var(--color-text-light);
+    }
+
+    .footer-contact a {
+        color: var(--color-text-light);
+        text-decoration: underline;
+    }
+
+    .footer-contact a:hover,
+    .footer-contact a:focus {
+        color: var(--color-secondary);
+    }
+
+    .social-links {
+        display: flex;
+        gap: var(--spacing-md);
+        margin-top: var(--spacing-lg);
+    }
+
+    .social-links a {
+        color: var(--color-text-light);
+        font-size: 1.8rem;
+        transition: color var(--transition-fast), transform var(--transition-fast);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .social-links a:hover,
+    .social-links a:focus {
+        color: var(--color-secondary);
+        transform: translateY(-3px);
+        background-color: rgba(255, 255, 255, 0.2);
+        text-decoration: none;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding-top: var(--spacing-md);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* ============================================
+       BACK TO TOP BUTTON
+       ============================================ */
+    .back-to-top {
+        position: fixed;
+        bottom: var(--spacing-xl);
+        right: var(--spacing-xl);
+        background-color: var(--color-secondary);
+        color: var(--color-text-light);
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        box-shadow: var(--shadow-md);
+        transition: background-color var(--transition), transform var(--transition), opacity var(--transition);
+        z-index: var(--z-fixed);
+        opacity: 0;
+        visibility: hidden;
+        border: none;
+        cursor: pointer;
+    }
+
+    .back-to-top.show {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .back-to-top:hover,
+    .back-to-top:focus {
+        background-color: var(--color-secondary-dark);
+        transform: translateY(-5px);
+        outline: none;
+    }
+
+    /* ============================================
+       MEDIA QUERIES (RESPONSIVIDADE)
+       ============================================ */
+    @media (max-width: 992px) {
+        h1 { font-size: 3.5rem; }
+        h2 { font-size: 2.2rem; }
+        h3 { font-size: 1.75rem; }
+
+        .main-menu ul {
+            gap: var(--spacing-lg);
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+        }
+        .hero-content p {
+            font-size: 1.3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+        }
+
+        .footer-content {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .main-header .container {
+            padding: 0 var(--spacing-lg);
+        }
+
+        .hamburger {
+            display: block;
+        }
+
+        .main-menu {
+            position: fixed;
+            top: 0;
+            right: -100%; /* Escondido à direita */
+            width: 70%;
+            max-width: 300px;
+            height: 100vh;
+            background-color: var(--color-primary-dark);
+            padding-top: var(--header-height);
+            box-shadow: var(--shadow-lg);
+            transition: right var(--transition-slow);
+            z-index: var(--z-fixed) - 1; /* Abaixo do hamburger */
+        }
+
+        .main-menu.active {
+            right: 0; /* Mostra o menu */
+        }
+
+        .main-menu ul {
+            flex-direction: column;
+            align-items: flex-start;
+            padding: var(--spacing-xl);
+            gap: var(--spacing-md);
+        }
+
+        .main-menu a {
+            width: 100%;
+            padding: var(--spacing-md) 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .main-menu a::after {
+            display: none; /* Remove underline animado em mobile */
+        }
+
+        .main-menu a:hover,
+        .main-menu a:focus,
+        .main-menu a.active {
+            color: var(--color-secondary);
+            background-color: rgba(255, 255, 255, 0.05);
+            text-decoration: none;
+        }
+
+        .hero-section {
+            height: auto;
+            min-height: 100vh;
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .hero-content h1 {
+            font-size: 2.8rem;
+        }
+        .hero-content p {
+            font-size: 1.1rem;
+        }
+
+        .hero-cta-group {
+            flex-direction: column;
+            gap: var(--spacing-md);
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+        }
+
+        #quem-somos .content-wrapper {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        #quem-somos .image-content {
+            order: -1; /* Move a imagem para cima em mobile */
+        }
+
+        .timeline-main-image {
+            height: 300px;
+        }
+
+        .timeline-thumbnail {
+            width: 80px;
+            height: 55px;
+        }
+
+        .footer-content {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        .footer-links h4::after,
+        .footer-contact h4::after {
+            margin: var(--spacing-sm) auto 0; /* Centraliza o underline */
+        }
+
+        .social-links {
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 1.8rem; }
+        h3 { font-size: 1.5rem; }
+
+        .hero-content h1 {
+            font-size: 2.2rem;
+        }
+        .hero-content p {
+            font-size: 1rem;
+        }
+
+        .section-title h2 {
+            font-size: 1.8rem;
+        }
+
+        .cta-button {
+            padding: var(--spacing-sm) var(--spacing-lg);
+            font-size: 0.9rem;
+        }
+
+        .timeline-main-image {
+            height: 220px;
+        }
+
+        .timeline-thumbnail {
+            width: 60px;
+            height: 40px;
+        }
+
+        .lightbox-content {
+            max-width: 95%;
+            max-height: 95%;
+        }
+
+        .close-lightbox {
+            width: 35px;
+            height: 35px;
+            font-size: 1.2rem;
+            top: var(--spacing-sm);
+            right: var(--spacing-sm);
+        }
+
+        .back-to-top {
+            width: 40px;
+            height: 40px;
+            font-size: 1.5rem;
+            bottom: var(--spacing-lg);
+            right: var(--spacing-lg);
+        }
+    }
+
+    /* Animações */
+    @keyframes fadeInScale {
+        from {
+            opacity: 0;
+            transform: scale(0.9);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    @keyframes glow {
+        0% {
+            box-shadow: 0 0 5px var(--color-secondary), 0 0 10px var(--color-secondary);
+        }
+        50% {
+            box-shadow: 0 0 15px var(--color-secondary), 0 0 25px var(--color-secondary);
+        }
+        100% {
+            box-shadow: 0 0 5px var(--color-secondary), 0 0 10px var(--color-secondary);
+        }
+    }
+
+    /* Animação para elementos que aparecem ao rolar (ex: cards, imagens) */
+    .fade-in-up {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-in-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* ============================================
+       PRINT STYLES
+       ============================================ */
+    @media print {
+        /* Esconde elementos não essenciais para impressão */
+        .main-header,
+        .hamburger,
+        .cta-button,
+        .back-to-top,
+        .image-lightbox,
+        .hero-overlay, /* Remove overlay para melhor visibilidade da imagem */
+        .timeline-thumbnails, /* Miniaturas não são necessárias na impressão */
+        .social-links,
+        .footer-bottom {
+            display: none !important;
+        }
+
+        body {
+            color: #000;
+            background: #fff;
+            font-size: 12pt;
+        }
+
+        a {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        a::after {
+            content: " (" attr(href) ")"; /* Mostra o URL dos links */
+            font-size: 9pt;
+        }
+
+        .hero-section {
+            background: none !important;
+            color: #000 !important;
+            min-height: auto;
+            padding: 1rem 0;
+            height: auto;
+        }
+
+        .hero-background {
+            filter: none !important; /* Remove escurecimento da imagem de fundo */
+            position: static; /* Não flutua */
+            width: 100%;
+            height: auto;
+            margin-bottom: 1rem;
+        }
+
+        .hero-background img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .hero-content {
+            color: #000 !important;
+            text-shadow: none !important;
+            padding: 0;
+        }
+
+        .hero-content h1,
+        .hero-content p {
+            color: #000 !important;
+            text-shadow: none !important;
+        }
+
+        section {
+            page-break-inside: avoid; /* Evita quebra de página dentro de seções */
+            padding: 1rem 0;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        section:nth-of-type(even) {
+            background-color: #f9f9f9;
+        }
+
+        h1, h2, h3, h4 {
+            color: #000 !important;
+            page-break-after: avoid; /* Evita quebra de página após títulos */
+        }
+
+        h2::after,
+        .footer-links h4::after,
+        .footer-contact h4::after {
+            display: none; /* Remove underlines decorativos */
+        }
+
+        .pillar-card,
+        .event-card {
+            box-shadow: none;
+            border: 1px solid #ddd;
+            page-break-inside: avoid;
+            margin-bottom: 1rem;
+        }
+
+        .pillar-card:hover, .pillar-card:focus-within,
+        .event-card:hover, .event-card:focus-within {
+            transform: none;
+            box-shadow: none;
+            outline: none;
+        }
+
+        .timeline-container {
+            display: block;
+        }
+
+        .timeline-main-image {
+            height: auto;
+            max-height: 400px;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-main-image img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .footer-content {
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            text-align: left;
+        }
+
+        .footer-brand .logo {
+            color: #000;
+        }
+
+        .footer-brand .logo span {
+            color: #000;
+        }
+
+        .footer-brand p,
+        .footer-links ul li a,
+        .footer-contact p {
+            color: #333;
+        }
+    }
+</style>
+
+
+    
+    Pular para o conteúdo principal<!-- Header Principal -->
+<header id="main-header" class="main-header">
+    <div class="container">
+        <a href="#hero" class="logo" aria-label="Página inicial do Instituto Cultural LEGIOS">LEGIOS<span>.</span></a>
+        <nav class="main-menu" aria-label="Navegação Principal">
+            <button id="hamburger" class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="nav-list">
+                <li><a href="#quem-somos" class="nav-link">Quem Somos</a></li>
+                <li><a href="#o-que-fazemos" class="nav-link">O Que Fazemos</a></li>
+                <li><a href="#eventos" class="nav-link">Eventos</a></li>
+                <li><a href="#como-participar" class="nav-link">Como Participar</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background" role="img" aria-label="Pessoas em atividade comunitária, representando a missão do Instituto LEGIOS."></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Instituto Cultural LEGIOS</h1>
+            <p>Integração, Cultura e Esporte para Transformar Vidas em Salvador/BA.</p>
+            <div class="hero-cta-group">
+                <a href="https://wa.me/5571998888998" target="_blank" rel="noopener noreferrer" class="cta-button whatsapp-cta">
+                    <span class="sr-only">Fale conosco via WhatsApp</span>
+                    Fale Conosco
+                </a>
+                <a href="#como-participar" class="cta-button secondary-cta">Quero Fazer Parte</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quem Somos Section -->
+    <section id="quem-somos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Quem Somos</h2>
+            </div>
+            <div class="content-wrapper">
+                <div class="text-content fade-in-up" data-animate="fade-in-up">
+                    <h3>Nossa História e Missão</h3>
+                    <p>O Instituto Cultural LEGIOS nasceu do sonho de promover o desenvolvimento humano e social através de pilares fundamentais: cultura, esporte e lazer. Desde a nossa fundação em 2010, temos trabalhado incansavelmente para criar um ambiente onde a comunidade de Salvador/BA possa se integrar, aprender e crescer.</p>
+                    <p>Acreditamos que o acesso à cultura e ao esporte é um direito de todos e uma ferramenta poderosa para a transformação social. Nossos projetos são desenhados para empoderar indivíduos, fortalecer laços comunitários e construir um futuro mais justo e vibrante para todos.</p>
+                    <p>Com transparência e dedicação, buscamos ser um agente de mudança, inspirando e capacitando pessoas a descobrirem seu potencial e a contribuírem ativamente para a sociedade.</p>
+                </div>
+                <div class="image-content fade-in-up" data-animate="fade-in-up">
+                    <img data-src="https://picsum.photos/id/237/500/400" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Grupo de pessoas sorrindo e interagindo em um evento comunitário, simbolizando a integração do Instituto LEGIOS." loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O Que Fazemos Section -->
+    <section id="o-que-fazemos">
+        <div class="container">
+            <div class="section-title">
+                <h2>O Que Fazemos</h2>
+            </div>
+            <div class="pillar-cards-grid">
+                <div class="pillar-card fade-in-up" data-animate="fade-in-up">
+                    <span class="icon" aria-hidden="true">🎭</span>
+                    <h3>Cultura</h3>
+                    <p>Promovemos oficinas de arte, música, dança e teatro, valorizando as expressões locais e incentivando a criatividade e o intercâmbio cultural na comunidade.</p>
+                </div>
+                <div class="pillar-card fade-in-up" data-animate="fade-in-up" data-delay="0.1s">
+                    <span class="icon" aria-hidden="true">⚽</span>
+                    <h3>Esporte</h3>
+                    <p>Oferecemos atividades esportivas diversas, como futebol, basquete e capoeira, focando no desenvolvimento físico, trabalho em equipe e disciplina para todas as idades.</p>
+                </div>
+                <div class="pillar-card fade-in-up" data-animate="fade-in-up" data-delay="0.2s">
+                    <span class="icon" aria-hidden="true">🎉</span>
+                    <h3>Lazer e Integração</h3>
+                    <p>Organizamos eventos comunitários, passeios e atividades recreativas que estimulam a convivência, o bem-estar e o fortalecimento dos laços sociais.</p>
+                </div>
+                <div class="pillar-card fade-in-up" data-animate="fade-in-up" data-delay="0.3s">
+                    <span class="icon" aria-hidden="true">📚</span>
+                    <h3>Educação</h3>
+                    <p>Complementamos a formação com cursos e palestras sobre temas relevantes, visando o desenvolvimento pessoal e profissional dos participantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos Section (Timeline) -->
+    <section id="eventos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Eventos e Conquistas</h2>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-main-image">
+                    <img id="timeline-main-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Imagem principal do evento: Crianças participando de uma oficina de pintura" loading="lazy">
+                    <div class="caption" id="timeline-main-caption">Crianças participando de uma oficina de pintura.</div>
+                </div>
+                <div id="timeline-thumbnails" class="timeline-thumbnails">
+                    <!-- Thumbnails serão carregadas via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Participar Section -->
+    <section id="como-participar">
+        <div class="container">
+            <div class="section-title">
+                <h2>Como Participar</h2>
+            </div>
+            <div class="participation-grid">
+                <div class="participation-card fade-in-up" data-animate="fade-in-up">
+                    <span class="icon" aria-hidden="true">🤝</span>
+                    <h3>Seja Voluntário</h3>
+                    <p>Sua energia e tempo podem fazer a diferença! Junte-se à nossa equipe e ajude a transformar vidas.</p>
+                    <a href="https://wa.me/5571998888998?text=Olá! Gostaria de ser voluntário no Instituto LEGIOS."
+                       target="_blank" rel="noopener noreferrer" class="cta-button secondary-cta">
+                        Quero Ser Voluntário
+                    </a>
+                </div>
+                <div class="participation-card fade-in-up" data-animate="fade-in-up" data-delay="0.1s">
+                    <span class="icon" aria-hidden="true">💰</span>
+                    <h3>Faça uma Doação</h3>
+                    <p>Contribua financeiramente para a manutenção e expansão de nossos projetos sociais.</p>
+                    <a href="#contato" class="cta-button primary-cta">
+                        Doar Agora
+                    </a>
+                </div>
+                <div class="participation-card fade-in-up" data-animate="fade-in-up" data-delay="0.2s">
+                    <span class="icon" aria-hidden="true">💼</span>
+                    <h3>Proponha uma Parceria</h3>
+                    <p>Empresas e organizações podem se unir a nós para potencializar o impacto de nossas ações.</p>
+                    <a href="https://wa.me/5571998888998?text=Olá! Gostaria de propor uma parceria com o Instituto LEGIOS."
+                       target="_blank" rel="noopener noreferrer" class="cta-button secondary-cta">
+                        Propor Parceria
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato">
+        <div class="container">
+            <div class="section-title">
+                <h2>Fale Conosco</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info fade-in-up" data-animate="fade-in-up">
+                    <h3>Informações de Contato</h3>
+                    <p>Estamos sempre abertos para ouvir você. Entre em contato conosco para dúvidas, sugestões ou para saber mais sobre como participar.</p>
+                    <p><strong>Endereço:</strong> Rua Exemplo, 123, Bairro Centro, Salvador - BA, 40000-000</p>
+                    <p><strong>Telefone:</strong> <a href="tel:+5571998888998">(71) 99988-8998</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:contato@legios.ong">contato@legios.ong</a></p>
+                    <p><strong>Horário de Atendimento:</strong> Segunda a Sexta, das 9h às 17h</p>
+                </div>
+                <div class="contact-form-wrapper fade-in-up" data-animate="fade-in-up" data-delay="0.1s">
+                    <h3>Envie sua Mensagem</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo:</label>
+                            <input type="text" id="name" name="name" aria-required="true" required>
+                            <span id="name-error" class="error-message" aria-live="polite">Por favor, digite seu nome.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" aria-required="true" required>
+                            <span id="email-error" class="error-message" aria-live="polite">Por favor, digite um email válido.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefone (opcional):</label>
+                            <input type="tel" id="phone" name="phone" pattern="^|¨D?\d{2}¨D|?[\s-]?\d{4,5}-?\d{4}¨D" aria-describedby="phone-format">
+                            <span id="phone-format" class="sr-only">Formato esperado: (XX) XXXX-XXXX ou XXXXXXXXXXX</span>
+                            <span id="phone-error" class="error-message" aria-live="polite">Por favor, digite um telefone válido (ex: (71) 99988-8998).</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem:</label>
+                            <textarea id="message" name="message" rows="5" aria-required="true" required></textarea>
+                            <span id="message-error" class="error-message" aria-live="polite">Por favor, digite sua mensagem.</span>
+                        </div>
+                        <button type="submit" class="form-submit-button">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#hero" class="logo" aria-label="Página inicial do Instituto Cultural LEGIOS">LEGIOS<span>.</span></a>
+                <p>Transformando vidas através da cultura, esporte e lazer em Salvador/BA.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/legios" target="_blank" rel="noopener noreferrer" aria-label="Visite nossa página no Facebook">
+                        <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="facebook-f" class="svg-inline--fa fa-facebook-f" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg>
+                    </a>
+                    <a href="https://instagram.com/legios" target="_blank" rel="noopener noreferrer" aria-label="Visite nosso perfil no Instagram">
+                        <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram" class="svg-inline--fa fa-instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1-27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.2-26.2 26.2-34.4 58-36.2 93.9-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9 26.2 26.2 58 34.4 93.9 36.2 37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>
+                    </a>
+                    <a href="https://twitter.com/legios" target="_blank" rel="noopener noreferrer" aria-label="Visite nosso perfil no Twitter">
+                        <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="twitter" class="svg-inline--fa fa-twitter" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M459.37 151.716c.325 4.548 .325 9.097 .325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447 1.094 16.574 1.365 25.086 1.365 49.38 0 94.574-16.574 130.57-44.246-46.132-1.094-84.01-31.248-97.55-72.414 6.767 1.094 13.795 2.187 20.943 2.187 10.557 0 20.721-1.094 30.294-3.278-48.214-9.762-84.01-49.711-84.01-98.344 0-1.094 .109-2.187 .109-3.278 13.645 7.659 29.538 12.424 46.86 13.645-28.919-19.427-47.951-53.407-47.951-91.288 0-20.182 6.767-38.693 18.042-54.321 51.72-63.794 129.33-105.295 216.323-109.837 1.094-9.097 2.187-18.042 2.187-27.097 0-61.685 50.06-111.767 111.766-111.767 32.13 0 61.045 13.645 81.396 35.671 25.35-4.548 49.021-14.122 70.165-26.658-8.447 26.318-26.658 48.574-50.28 62.564 23.459-2.187 46.019-9.097 67.003-18.672-15.021 23.57-33.854 44.838-54.32 60.316z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#quem-somos">Quem Somos</a></li>
+                    <li><a href="#o-que-fazemos">O Que Fazemos</a></li>
+                    <li><a href="#eventos">Eventos</a></li>
+                    <li><a href="#como-participar">Como Participar</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Nosso Contato</h4>
+                <p>Rua Exemplo, 123, Bairro Centro</p>
+                <p>Salvador - BA, 40000-000</p>
+                <p>Email: <a href="mailto:contato@legios.ong">contato@legios.ong</a></p>
+                <p>Telefone: <a href="tel:+5571998888998">(71) 99988-8998</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Instituto Cultural LEGIOS. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Lightbox para Imagens da Timeline -->
+<div id="image-lightbox" class="image-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+        <h2 id="lightbox-title" class="sr-only">Visualização de Imagem em Destaque</h2>
+        <img id="lightbox-img" src="" alt="Imagem em destaque do evento" loading="eager">
+        <button id="close-lightbox" class="close-lightbox" aria-label="Fechar visualização da imagem">×</button>
+    </div>
+</div>
+
+<!-- Botão Voltar ao Topo -->
+<button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo da página">↑</button>
+
+<!-- JavaScript Integrado -->
+<script defer>
+    /*
+     * script.js - Instituto Cultural LEGIOS
+     * Autor: Herbert (via Claude) | Revisão: DeepSeek
+     * Data: 02/02/2026
+     * Descrição: Interatividade e funcionalidades para o site one-page
+     * Dependências: Modern JavaScript (ES6+), compatível com todos navegadores modernos
+     */
+    class LegiosWebsite {
+        constructor() {
+            this.init();
+        }
+
+        init() {
+            this.cacheElements();
+            this.initMenu();
+            this.initScrollEffects();
+            this.initTimeline();
+            this.initSmoothScroll();
+            this.initLazyLoading();
+            this.initEventListeners();
+            this.initAnimations();
+            this.initBackToTop();
+            this.initFormValidation();
+            this.initAccessibility();
+        }
+
+        cacheElements() {
+            // Header e Navegação
+            this.header = document.getElementById('main-header');
+            this.hamburger = document.getElementById('hamburger');
+            this.navList = document.getElementById('nav-list');
+            this.navLinks = document.querySelectorAll('.nav-link');
+            this.skipLink = document.querySelector('.skip-link');
+
+            // Hero Section
+            this.heroSection = document.querySelector('.hero-section');
+            this.heroBackground = document.querySelector('.hero-background');
+
+            // Timeline
+            this.timelineThumbnails = document.getElementById('timeline-thumbnails');
+            this.timelineMainImg = document.getElementById('timeline-main-img');
+            this.timelineMainCaption = document.getElementById('timeline-main-caption');
+            this.lightbox = document.getElementById('image-lightbox');
+            this.lightboxImg = document.getElementById('lightbox-img');
+            this.closeLightbox = document.getElementById('close-lightbox');
+
+            // Formulários e Botões
+            this.whatsappButtons = document.querySelectorAll('.whatsapp-cta, .whatsapp-link');
+            this.ctaButtons = document.querySelectorAll('.cta-button');
+            this.backToTop = document.getElementById('back-to-top');
+            this.contactForm = document.getElementById('contact-form');
+
+            // Sections para scroll spy
+            this.sections = document.querySelectorAll('section[id]');
+
+            // Elementos para animação
+            this.animatedElements = document.querySelectorAll('[data-animate]');
+        }
+
+        initEventListeners() {
+            // Eventos globais que não se encaixam em módulos específicos
+            window.addEventListener('scroll', this.throttle(() => {
+                this.handleScroll();
+            }, 100)); // Throttle para otimizar eventos de scroll
+            window.addEventListener('resize', this.debounce(() => {
+                this.handleResize();
+            }, 200)); // Debounce para otimizar eventos de resize
+        }
+
+        handleScroll() {
+            this.toggleHeaderSticky();
+            this.updateActiveNavLink();
+            this.toggleBackToTopButton();
+            this.parallaxHero();
+        }
+
+        handleResize() {
+            // Lógica para ajustar elementos em resize, se necessário
+            // Por exemplo, fechar o menu mobile se a tela for redimensionada para desktop
+            if (window.innerWidth > 768 && this.navList && this.navList.classList.contains('active')) {
+                this.closeMenu();
+            }
+        }
+
+        initMenu() {
+            if (!this.hamburger || !this.navList) return;
+
+            this.hamburger.addEventListener('click', () => {
+                this.toggleMenu();
+            });
+
+            // Fechar menu ao clicar em um link
+            this.navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (this.navList.classList.contains('active')) {
+                        this.closeMenu();
+                    }
+                });
+            });
+
+            // Fechar menu ao clicar fora dele (apenas em mobile)
+            document.addEventListener('click', (e) => {
+                if (window.innerWidth <= 768 && this.navList.classList.contains('active') &&
+                    !this.navList.contains(e.target) && !this.hamburger.contains(e.target)) {
+                    this.closeMenu();
+                }
+            });
+
+            // Fechar menu com a tecla ESC
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && this.navList.classList.contains('active')) {
+                    this.closeMenu();
+                }
+            });
+        }
+
+        toggleMenu() {
+            this.navList.classList.toggle('active');
+            this.hamburger.classList.toggle('active');
+            const isExpanded = this.hamburger.classList.contains('active');
+            this.hamburger.setAttribute('aria-expanded', isExpanded);
+            document.body.style.overflow = isExpanded ? 'hidden' : 'auto'; // Impede rolagem do body
+        }
+
+        closeMenu() {
+            this.navList.classList.remove('active');
+            this.hamburger.classList.remove('active');
+            this.hamburger.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = 'auto';
+        }
+
+        initScrollEffects() {
+            this.toggleHeaderSticky(); // Define o estado inicial do header
+            this.updateActiveNavLink(); // Define o link ativo inicial
+            this.toggleBackToTopButton(); // Define o estado inicial do botão
+            this.parallaxHero(); // Define o estado inicial do parallax
+        }
+
+        toggleHeaderSticky() {
+            if (this.header) {
+                if (window.scrollY > 50) {
+                    this.header.classList.add('scrolled');
+                } else {
+                    this.header.classList.remove('scrolled');
+                }
+            }
+        }
+
+        updateActiveNavLink() {
+            if (!this.sections.length || !this.navLinks.length) return;
+
+            let currentActive = '';
+            const headerHeight = this.header ? this.header.offsetHeight : 0; // Altura do header para offset
+
+            this.sections.forEach(section => {
+                const sectionTop = section.offsetTop - headerHeight - 1; // Ajuste para quando a seção entra na view
+                const sectionBottom = sectionTop + section.offsetHeight;
+
+                if (window.scrollY >= sectionTop && window.scrollY < sectionBottom) {
+                    currentActive = section.getAttribute('id');
+                }
+            });
+
+            this.navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(currentActive)) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        parallaxHero() {
+            if (this.heroBackground) {
+                const scrollPosition = window.scrollY;
+                // Ajuste o fator de rolagem para controlar a velocidade do parallax
+                this.heroBackground.style.transform = `translateY(¨D{scrollPosition * 0.4}px) scale(1.05)`;
+            }
+        }
+
+        initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        const headerHeight = this.header ? this.header.offsetHeight : 0;
+                        const targetPosition = targetElement.offsetTop - headerHeight;
+
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+
+                        // Para garantir que o foco seja movido para o elemento após o scroll
+                        targetElement.focus({ preventScroll: true });
+                        if (targetElement.id === 'main-content') {
+                            targetElement.removeAttribute('tabindex'); // Remove tabindex se for o skip-link
+                        }
+                    }
+                });
+            });
+        }
+
+        initBackToTop() {
+            if (!this.backToTop) return;
+
+            this.backToTop.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        toggleBackToTopButton() {
+            if (this.backToTop) {
+                if (window.scrollY > window.innerHeight / 2) { // Mostra após rolar metade da tela
+                    this.backToTop.classList.add('show');
+                } else {
+                    this.backToTop.classList.remove('show');
+                }
+            }
+        }
+
+        initTimeline() {
+            if (!this.timelineThumbnails || !this.timelineMainImg || !this.timelineMainCaption || !this.lightbox || !this.closeLightbox) return;
+
+            const timelineData = [
+                {
+                    thumb: 'https://picsum.photos/id/250/100/70',
+                    full: 'https://picsum.photos/id/250/800/450',
+                    title: 'Oficina de Pintura Infantil (2023)',
+                    description: 'Crianças explorando a criatividade em nossa oficina de pintura.'
+                },
+                {
+                    thumb: 'https://picsum.photos/id/251/100/70',
+                    full: 'https://picsum.photos/id/251/800/450',
+                    title: 'Torneio de Futebol Comunitário (2022)',
+                    description: 'Comunidade reunida para o torneio anual de futebol.'
+                },
+                {
+                    thumb: 'https://picsum.photos/id/252/100/70',
+                    full: 'https://picsum.photos/id/252/800/450',
+                    title: 'Apresentação de Capoeira (2021)',
+                    description: 'Alunos demonstrando suas habilidades na capoeira.'
+                },
+                {
+                    thumb: 'https://picsum.photos/id/253/100/70',
+                    full: 'https://picsum.photos/id/253/800/450',
+                    title: 'Festival de Música Local (2020)',
+                    description: 'Artistas da comunidade se apresentando no festival.'
+                },
+                {
+                    thumb: 'https://picsum.photos/id/254/100/70',
+                    full: 'https://picsum.photos/id/254/800/450',
+                    title: 'Dia de Leitura na Praça (2019)',
+                    description: 'Incentivo à leitura com atividades ao ar livre.'
+                }
+            ];
+
+            // Carrega a primeira imagem como padrão
+            if (timelineData.length > 0) {
+                this.timelineMainImg.src = timelineData[0].full;
+                this.timelineMainImg.alt = timelineData[0].title;
+                this.timelineMainCaption.textContent = timelineData[0].description;
+            }
+
+            timelineData.forEach((item, index) => {
+                const thumbElement = document.createElement('button');
+                thumbElement.classList.add('timeline-thumbnail');
+                thumbElement.setAttribute('role', 'tab');
+                thumbElement.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
+                thumbElement.setAttribute('aria-controls', `timeline-panel-¨D{index}`);
+                thumbElement.setAttribute('id', `timeline-tab-¨D{index}`);
+                thumbElement.innerHTML = `
+                    <img data-src="¨D{item.thumb}" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Miniatura: ¨D{item.title}" loading="lazy">
+                    <span>¨D{item.title}</span>
+                `;
+
+                // Efeito de hover (mouseover/mouseout) para pré-visualização na imagem principal
+                thumbElement.addEventListener('mouseenter', () => {
+                    this.timelineMainImg.src = item.full;
+                    this.timelineMainImg.alt = item.title;
+                    this.timelineMainCaption.textContent = item.description;
+                });
+                // Opcional: voltar para a imagem ativa ao sair do hover, ou manter a última pré-visualizada
+                // Para este caso, manteremos a última pré-visualizada para simplicidade.
+
+                // Click para lightbox
+                thumbElement.addEventListener('click', () => {
+                    this.openLightbox(item.full, item.title);
+                    // Atualiza o estado aria-selected para acessibilidade
+                    this.timelineThumbnails.querySelectorAll('.timeline-thumbnail').forEach(btn => {
+                        btn.setAttribute('aria-selected', 'false');
+                    });
+                    thumbElement.setAttribute('aria-selected', 'true');
+                });
+
+                // Suporte a teclado para lightbox (Enter/Espaço)
+                thumbElement.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        this.openLightbox(item.full, item.title);
+                        this.timelineThumbnails.querySelectorAll('.timeline-thumbnail').forEach(btn => {
+                            btn.setAttribute('aria-selected', 'false');
+                        });
+                        thumbElement.setAttribute('aria-selected', 'true');
+                    }
+                });
+
+                this.timelineThumbnails.appendChild(thumbElement);
+            });
+
+            // Lightbox functionality
+            this.closeLightbox.addEventListener('click', () => {
+                this.closeLightboxFunc();
+            });
+
+            // Fecha lightbox ao clicar fora da imagem
+            this.lightbox.addEventListener('click', (e) => {
+                if (e.target === this.lightbox) {
+                    this.closeLightboxFunc();
+                }
+            });
+
+            // Fecha lightbox com a tecla ESC
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && this.lightbox.classList.contains('active')) {
+                    this.closeLightboxFunc();
+                }
+            });
+        }
+
+        openLightbox(src, alt) {
+            if (this.lightbox && this.lightboxImg) {
+                this.lightboxImg.src = src;
+                this.lightboxImg.alt = alt;
+                this.lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden'; // Impede rolagem do body
+                this.closeLightbox.focus(); // Move o foco para o botão de fechar
+            }
+        }
+
+        closeLightboxFunc() {
+            if (this.lightbox) {
+                this.lightbox.classList.remove('active');
+                document.body.style.overflow = 'auto';
+                // Opcional: restaurar foco para o elemento que abriu o lightbox
+                // this.lastFocusedElement.focus();
+            }
+        }
+
+        // 6. Lazy Loading Images (usando IntersectionObserver)
+        initLazyLoading() {
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            if (img.dataset.src) { // Verifica se tem data-src para lazy load
+                                img.src = img.dataset.src;
+                                img.removeAttribute('data-src'); // Remove para não carregar novamente
+                            }
+                            img.classList.add('loaded'); // Adiciona classe para possíveis efeitos de fade-in
+                            observer.unobserve(img);
+                        }
+                    });
+                }, {
+                    rootMargin: '0px 0px 100px 0px' // Carrega imagens 100px antes de entrar na viewport
+                });
+
+                document.querySelectorAll('img[data-src]').forEach(img => {
+                    imageObserver.observe(img);
+                });
+            } else {
+                // Fallback para navegadores sem IntersectionObserver
+                document.querySelectorAll('img[data-src]').forEach(img => {
+                    img.src = img.dataset.src;
+                    img.removeAttribute('data-src');
+                });
+            }
+        }
+
+        initAnimations() {
+            if (!this.animatedElements.length || !('IntersectionObserver' in window)) return;
+
+            const animationObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                rootMargin: '0px 0px -10% 0px' // Ativa a animação quando 90% do elemento está visível
+            });
+
+            this.animatedElements.forEach(element => {
+                animationObserver.observe(element);
+            });
+        }
+
+        initFormValidation() {
+            if (!this.contactForm) return;
+
+            this.contactForm.addEventListener('submit', (e) => {
+                e.preventDefault(); // Previne o envio padrão do formulário
+                let isValid = true;
+
+                // Validação do Nome
+                const nameInput = document.getElementById('name');
+                const nameError = document.getElementById('name-error');
+                if (nameInput && nameError) {
+                    if (nameInput.value.trim() === '') {
+                        nameInput.closest('.form-group').classList.add('error');
+                        nameError.style.display = 'block';
+                        isValid = false;
+                    } else {
+                        nameInput.closest('.form-group').classList.remove('error');
+                        nameError.style.display = 'none';
+                    }
+                }
+
+                // Validação do Email
+                const emailInput = document.getElementById('email');
+                const emailError = document.getElementById('email-error');
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+¨D/;
+                if (emailInput && emailError) {
+                    if (!emailPattern.test(emailInput.value.trim())) {
+                        emailInput.closest('.form-group').classList.add('error');
+                        emailError.style.display = 'block';
+                        isValid = false;
+                    } else {
+                        emailInput.closest('.form-group').classList.remove('error');
+                        emailError.style.display = 'none';
+                    }
+                }
+
+                // Validação do Telefone (opcional, mas com padrão)
+                const phoneInput = document.getElementById('phone');
+                const phoneError = document.getElementById('phone-error');
+                const phonePattern = /^|¨D?\d{2}¨D|?[\s-]?\d{4,5}-?\d{4}¨D/; // Ex: (71) 99988-8998 ou 71999888998
+                if (phoneInput && phoneError && phoneInput.value.trim() !== '') {
+                    if (!phonePattern.test(phoneInput.value.trim())) {
+                        phoneInput.closest('.form-group').classList.add('error');
+                        phoneError.style.display = 'block';
+                        isValid = false;
+                    } else {
+                        phoneInput.closest('.form-group').classList.remove('error');
+                        phoneError.style.display = 'none';
+                    }
+                } else if (phoneInput && phoneError && phoneInput.value.trim() === '') {
+                    phoneInput.closest('.form-group').classList.remove('error');
+                    phoneError.style.display = 'none';
+                }
+
+
+                // Validação da Mensagem
+                const messageInput = document.getElementById('message');
+                const messageError = document.getElementById('message-error');
+                if (messageInput && messageError) {
+                    if (messageInput.value.trim() === '') {
+                        messageInput.closest('.form-group').classList.add('error');
+                        messageError.style.display = 'block';
+                        isValid = false;
+                    } else {
+                        messageInput.closest('.form-group').classList.remove('error');
+                        messageError.style.display = 'none';
+                    }
+                }
+
+                if (isValid) {
+                    // Se tudo estiver válido, você pode enviar o formulário (ex: via AJAX)
+                    alert('Formulário enviado com sucesso! Em breve entraremos em contato.');
+                    this.contactForm.reset(); // Limpa o formulário
+                    // Aqui você faria uma requisição fetch/XMLHttpRequest para enviar os dados
+                    // Ex: fetch('/api/contact', { method: 'POST', body: new FormData(this.contactForm) });
+                } else {
+                    alert('Por favor, corrija os erros no formulário.');
+                }
+            });
+        }
+
+        initAccessibility() {
+            // Skip link funcionalidade
+            if (this.skipLink) {
+                this.skipLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const mainContent = document.querySelector('main');
+                    if (mainContent) {
+                        mainContent.setAttribute('tabindex', '-1'); // Torna o main focável
+                        mainContent.focus();
+                        mainContent.removeAttribute('tabindex'); // Remove tabindex após focar
+                    }
+                });
+            }
+
+            // Adicionar outline visível para foco em elementos interativos
+            document.body.addEventListener('keydown', (e) => {
+                if (e.key === 'Tab') {
+                    document.body.classList.add('user-is-tabbing');
+                }
+            });
+            document.body.addEventListener('mousedown', () => {
+                document.body.classList.remove('user-is-tabbing');
+            });
+
+            // Suporte a prefers-reduced-motion
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+            if (prefersReducedMotion.matches) {
+                document.body.classList.add('reduced-motion');
+            }
+            prefersReducedMotion.addEventListener('change', () => {
+                if (prefersReducedMotion.matches) {
+                    document.body.classList.add('reduced-motion');
+                } else {
+                    document.body.classList.remove('reduced-motion');
+                }
+            });
+        }
+
+        // Função utilitária para throttle (limitar a frequência de execução de uma função)
+        throttle(func, limit) {
+            let inThrottle;
+            return function() {
+                const args = arguments;
+                const context = this;
+                if (!inThrottle) {
+                    func.apply(context, args);
+                    inThrottle = true;
+                    setTimeout(() => inThrottle = false, limit);
+                }
+            };
+        }
+
+        // Função utilitária para debounce (atrasar a execução de uma função até que um período de inatividade passe)
+        debounce(func, delay) {
+            let timeout;
+            return function(...args) {
+                const context = this;
+                clearTimeout(timeout);
+                timeout = setTimeout(() => func.apply(context, args), delay);
+            };
+        }
+    }
+
+    // Inicializa a aplicação quando o DOM estiver completamente carregado
+    document.addEventListener('DOMContentLoaded', () => {
+        new LegiosWebsite();
+    });
+
+    // Captura erros globais não tratados
+    window.addEventListener('error', (event) => {
+        console.error('Erro JavaScript não tratado:', event.message, 'em', event.filename, 'linha', event.lineno);
+    });
+
+    // Captura rejeições de promises não tratadas
+    window.addEventListener('unhandledrejection', (event) => {
+        console.error('Rejeição de Promise não tratada:', event.reason);
+    });
+</script>
+
